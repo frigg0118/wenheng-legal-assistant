@@ -18,7 +18,9 @@
     <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./assets/icon-192.png" />
     <link rel="stylesheet" href="./styles.css" />
+    <script src="./documents.js" defer></script>
     <script src="./knowledge.js" defer></script>
+    <script src="./engine.js" defer></script>
     <script src="./app.js" defer></script>
   </head>
   <body>
@@ -147,14 +149,15 @@
             <div class="hero-copy">
               <div class="eyebrow reveal-item">
                 <span class="eyebrow-line"></span>
-                <span>先厘清事实，再找到下一步</span>
+                <span>问衡 · 法律信息梳理助手</span>
               </div>
               <h1 class="reveal-item">
                 把复杂的事，<br />
                 <em>问清楚。</em>
               </h1>
+              <!-- 开场白与 config/agent-config.json 中 opening.message 保持一致，修改时两处同步 -->
               <p class="hero-lead reveal-item">
-                从劳动、借贷到消费与婚姻家事。描述你遇到的情况，问衡会帮你判断问题类型、整理法律依据与可执行的行动清单。
+                你好，我是问衡，一名法律信息梳理助手。我会先听你讲清发生了什么，再帮你分清问题类型、需要准备的证据和可以采取的下一步。请从最困扰你的那件事说起；涉及人身安全时，请先拨打 110。
               </p>
               <div class="hero-meta reveal-item">
                 <span><i>01</i> 不上传案情</span>
@@ -193,7 +196,7 @@
 
             <div class="suggestion-wrap reveal-item">
               <div class="suggestion-heading">
-                <span>试着这样问</span>
+                <span>引导示例</span>
                 <span class="suggestion-rule"></span>
               </div>
               <div class="suggestions">
@@ -305,11 +308,18 @@
         </div>
         <div class="help-step">
           <span>02</span>
-          <div><strong>整理依据与步骤</strong><p>呈现法律条文要点、证据清单和建议的处理顺序。</p></div>
+          <div><strong>定位已核验的本地法条</strong><p>每张法律卡片都映射到知识库中的法律原文快照，可核对文档版本与 SHA-256。</p></div>
         </div>
         <div class="help-step">
           <span>03</span>
           <div><strong>只保存在你的设备</strong><p>问题不会发送到服务器；最近记录保存在浏览器本地。</p></div>
+        </div>
+        <div class="source-proof">
+          <div>
+            <strong><span id="knowledgeDocumentCount">31</span> 份真实法律文档</strong>
+            <p><span id="knowledgeCharacterCount">422,414</span> 字原文快照，覆盖法律、行政法规和司法解释。</p>
+          </div>
+          <a href="./knowledge-base/manifest.json" target="_blank" rel="noopener noreferrer">查看来源清单 ↗</a>
         </div>
         <div class="dialog-warning">
           <strong>请注意</strong>

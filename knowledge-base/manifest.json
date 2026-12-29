@@ -1,0 +1,630 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-29",
+  "knowledgeBase": {
+    "name": "问衡法律知识库",
+    "version": "2026.12",
+    "language": "zh-CN",
+    "documentCount": 31,
+    "totalBytes": 1222820,
+    "totalCharacters": 422414,
+    "sourceStrategy": "保留公开法律法规与司法解释的全文快照；应用层仅引用映射到这些文档的条文。",
+    "upstreamCollection": {
+      "repository": "https://github.com/LawRefBook/Laws",
+      "commit": "8d57497a5ccc2961de01be76bde61f8a34dd3589",
+      "collectionDescription": "LawRefBook/Laws 将国家法律法规数据库、国家行政法规库、国务院公报、最高人民法院等公开文本整理为 Markdown。"
+    },
+    "officialDatabase": "https://flk.npc.gov.cn/",
+    "verificationMethod": "逐文件保存 SHA-256；引用映射到对应文档后，可直接在网站中打开本地原文快照。"
+  },
+  "aliases": {
+    "《劳动合同法》": [
+      "labor-contract-law-2012"
+    ],
+    "《劳动法》": [
+      "labor-law-2018"
+    ],
+    "《劳动合同法实施条例》": [
+      "labor-contract-regulation-2008"
+    ],
+    "《劳动争议调解仲裁法》": [
+      "labor-dispute-arbitration-law-2007"
+    ],
+    "《最高人民法院关于审理劳动争议案件适用法律问题的解释（一）》": [
+      "labor-interpretation-i-2020"
+    ],
+    "《最高人民法院关于审理劳动争议案件适用法律问题的解释（二）》": [
+      "labor-interpretation-ii-2025"
+    ],
+    "《民法典》": [
+      "civil-code-general-2020",
+      "civil-code-contract-2020",
+      "civil-code-marriage-2020",
+      "civil-code-inheritance-2020",
+      "civil-code-personality-2020",
+      "civil-code-tort-2020"
+    ],
+    "《最高人民法院关于适用〈民法典〉婚姻家庭编的解释（一）》": [
+      "marriage-interpretation-i-2020"
+    ],
+    "《最高人民法院关于适用《民法典》婚姻家庭编的解释（一）》": [
+      "marriage-interpretation-i-2020"
+    ],
+    "《最高人民法院关于适用〈民法典〉婚姻家庭编的解释（二）》": [
+      "marriage-interpretation-ii-2025"
+    ],
+    "《最高人民法院关于适用《民法典》婚姻家庭编的解释（二）》": [
+      "marriage-interpretation-ii-2025"
+    ],
+    "《最高人民法院关于适用〈民法典〉合同编通则若干问题的解释》": [
+      "contract-interpretation-2023"
+    ],
+    "《最高人民法院关于适用《民法典》合同编通则若干问题的解释》": [
+      "contract-interpretation-2023"
+    ],
+    "《最高人民法院关于适用〈民法典〉继承编的解释（一）》": [
+      "inheritance-interpretation-i-2020"
+    ],
+    "《最高人民法院关于适用《民法典》继承编的解释（一）》": [
+      "inheritance-interpretation-i-2020"
+    ],
+    "《最高人民法院关于审理民间借贷案件适用法律若干问题的规定》": [
+      "private-lending-interpretation-2020"
+    ],
+    "《消费者权益保护法》": [
+      "consumer-protection-law-2013"
+    ],
+    "《消费者权益保护法实施条例》": [
+      "consumer-protection-regulation-2024"
+    ],
+    "《食品安全法》": [
+      "food-safety-law-2025"
+    ],
+    "《最高人民法院关于审理食品安全民事纠纷案件适用法律若干问题的解释（一）》": [
+      "food-safety-interpretation-i-2020"
+    ],
+    "《反家庭暴力法》": [
+      "anti-domestic-violence-law-2015"
+    ],
+    "《未成年人保护法》": [
+      "minors-protection-law-2024"
+    ],
+    "《个人信息保护法》": [
+      "personal-information-protection-law-2021"
+    ],
+    "《道路交通安全法》": [
+      "road-traffic-safety-law-2021"
+    ],
+    "《道路交通安全法实施条例》": [
+      "road-traffic-regulation-2017"
+    ],
+    "《最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释》": [
+      "traffic-damages-interpretation-2020"
+    ],
+    "《最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释（二）》": [
+      "traffic-damages-interpretation-ii-2026"
+    ],
+    "《民事诉讼法》": [
+      "civil-procedure-law-2023"
+    ],
+    "《治安管理处罚法》": [
+      "public-security-law-2025"
+    ],
+    "《刑法》": [
+      "criminal-law-2023"
+    ]
+  },
+  "documents": [
+    {
+      "id": "labor-contract-law-2012",
+      "title": "中华人民共和国劳动合同法（2012年修正）",
+      "documentType": "法律",
+      "topics": [
+        "labor"
+      ],
+      "localPath": "knowledge-base/documents/labor-contract-law-2012.md",
+      "upstreamPath": "社会法/劳动合同法(2012-12-28).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/社会法/劳动合同法(2012-12-28).md",
+      "sha256": "35b23c0e602e99f08d3f0491a576cc61ef44bb3ddee9bcf853a04992541701e6",
+      "bytes": 35020,
+      "characters": 12126,
+      "lines": 493,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "labor-law-2018",
+      "title": "中华人民共和国劳动法（2018年修正）",
+      "documentType": "法律",
+      "topics": [
+        "labor"
+      ],
+      "localPath": "knowledge-base/documents/labor-law-2018.md",
+      "upstreamPath": "社会法/劳动法(2018-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/社会法/劳动法(2018-12-29).md",
+      "sha256": "7889a77c4ab3def068bd398c53bdb1f1887d287d92513970cd8f52ab40a8065f",
+      "bytes": 25052,
+      "characters": 8768,
+      "lines": 419,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "labor-contract-regulation-2008",
+      "title": "中华人民共和国劳动合同法实施条例",
+      "documentType": "行政法规",
+      "topics": [
+        "labor"
+      ],
+      "localPath": "knowledge-base/documents/labor-contract-regulation-2008.md",
+      "upstreamPath": "行政法规/劳动合同法实施条例(2008-09-18).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法规/劳动合同法实施条例(2008-09-18).md",
+      "sha256": "80fd76f96f8b94986eab4afe45412fe2d210a4310a8c8008fc384ae52c67987d",
+      "bytes": 12989,
+      "characters": 4525,
+      "lines": 163,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "labor-dispute-arbitration-law-2007",
+      "title": "中华人民共和国劳动争议调解仲裁法",
+      "documentType": "法律",
+      "topics": [
+        "labor"
+      ],
+      "localPath": "knowledge-base/documents/labor-dispute-arbitration-law-2007.md",
+      "upstreamPath": "诉讼与非诉讼程序法/劳动争议调解仲裁法(2007-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/诉讼与非诉讼程序法/劳动争议调解仲裁法(2007-12-29).md",
+      "sha256": "6b5582d24ed618d8888e6ee34bf416f8ffc6513ef95014beb1b8b890757351b9",
+      "bytes": 16675,
+      "characters": 5803,
+      "lines": 249,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "labor-interpretation-i-2020",
+      "title": "最高人民法院关于审理劳动争议案件适用法律问题的解释（一）",
+      "documentType": "司法解释",
+      "topics": [
+        "labor"
+      ],
+      "localPath": "knowledge-base/documents/labor-interpretation-i-2020.md",
+      "upstreamPath": "司法解释/最高人民法院关于审理劳动争议案件适用法律问题的解释（一）(2020-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于审理劳动争议案件适用法律问题的解释（一）(2020-12-29).md",
+      "sha256": "0fde5ef02217be2a972986664b4d28acc60f9849a69b45a7ce87190a4b726006",
+      "bytes": 22510,
+      "characters": 7758,
+      "lines": 263,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "labor-interpretation-ii-2025",
+      "title": "最高人民法院关于审理劳动争议案件适用法律问题的解释（二）",
+      "documentType": "司法解释",
+      "topics": [
+        "labor"
+      ],
+      "localPath": "knowledge-base/documents/labor-interpretation-ii-2025.md",
+      "upstreamPath": "司法解释/最高人民法院关于审理劳动争议案件适用法律问题的解释（二）(2025-07-31).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于审理劳动争议案件适用法律问题的解释（二）(2025-07-31).md",
+      "sha256": "1edf67caa3c662238f482dd1e1a833f5b8df5e4877a4ab11ef9ff02abd7b5c2a",
+      "bytes": 9743,
+      "characters": 3379,
+      "lines": 113,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-code-general-2020",
+      "title": "中华人民共和国民法典·总则",
+      "documentType": "法律",
+      "topics": [
+        "loan",
+        "contract",
+        "marriage",
+        "inheritance"
+      ],
+      "localPath": "knowledge-base/documents/civil-code-general-2020.md",
+      "upstreamPath": "民法典/总则.md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法典/总则.md",
+      "sha256": "6869d16efbed8821f01180625f6006779471c077db77765a1a5d1a3a8ec38ef1",
+      "bytes": 48753,
+      "characters": 17029,
+      "lines": 813,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-code-contract-2020",
+      "title": "中华人民共和国民法典·合同编",
+      "documentType": "法律",
+      "topics": [
+        "loan",
+        "lease",
+        "contract",
+        "consumer"
+      ],
+      "localPath": "knowledge-base/documents/civil-code-contract-2020.md",
+      "upstreamPath": "民法典/合同编.md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法典/合同编.md",
+      "sha256": "52abf7a887f7bb85870e752d020cbc8e30e36cc867908b709a175142eeb387b8",
+      "bytes": 139396,
+      "characters": 48150,
+      "lines": 1749,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-code-marriage-2020",
+      "title": "中华人民共和国民法典·婚姻家庭编",
+      "documentType": "法律",
+      "topics": [
+        "marriage"
+      ],
+      "localPath": "knowledge-base/documents/civil-code-marriage-2020.md",
+      "upstreamPath": "民法典/婚姻家庭编.md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法典/婚姻家庭编.md",
+      "sha256": "f3a8cff6bbf23e3fe9066020b436207655d7d96c1c670aad739bbd2d3176167c",
+      "bytes": 20911,
+      "characters": 7307,
+      "lines": 353,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-code-inheritance-2020",
+      "title": "中华人民共和国民法典·继承编",
+      "documentType": "法律",
+      "topics": [
+        "inheritance"
+      ],
+      "localPath": "knowledge-base/documents/civil-code-inheritance-2020.md",
+      "upstreamPath": "民法典/继承编.md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法典/继承编.md",
+      "sha256": "893ab184604b637a0d03a464c10f19625e535fbcfa0b865632caa23064bbd6e2",
+      "bytes": 11220,
+      "characters": 3938,
+      "lines": 201,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-code-personality-2020",
+      "title": "中华人民共和国民法典·人格权编",
+      "documentType": "法律",
+      "topics": [
+        "privacy",
+        "marriage"
+      ],
+      "localPath": "knowledge-base/documents/civil-code-personality-2020.md",
+      "upstreamPath": "民法典/人格权编.md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法典/人格权编.md",
+      "sha256": "fcb72eea1401dbc044f80cc1d505e1f814442c3e52069c291fc9e95a438739ec",
+      "bytes": 15115,
+      "characters": 5263,
+      "lines": 227,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-code-tort-2020",
+      "title": "中华人民共和国民法典·侵权责任编",
+      "documentType": "法律",
+      "topics": [
+        "traffic",
+        "privacy"
+      ],
+      "localPath": "knowledge-base/documents/civil-code-tort-2020.md",
+      "upstreamPath": "民法典/侵权责任编.md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法典/侵权责任编.md",
+      "sha256": "11669c79eae70b7c5704efe55c11a1cfea725f3289450b32f9218a6e5ed938ff",
+      "bytes": 26906,
+      "characters": 9276,
+      "lines": 291,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "marriage-interpretation-i-2020",
+      "title": "最高人民法院关于适用《民法典》婚姻家庭编的解释（一）",
+      "documentType": "司法解释",
+      "topics": [
+        "marriage"
+      ],
+      "localPath": "knowledge-base/documents/marriage-interpretation-i-2020.md",
+      "upstreamPath": "司法解释/最高人民法院关于适用《民法典》婚姻家庭编的解释（一）(2020-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于适用《民法典》婚姻家庭编的解释（一）(2020-12-29).md",
+      "sha256": "f4c3bc5a825bdf70a76724fd022211d704428795d5cb3d5c8214e8a89f9441be",
+      "bytes": 27620,
+      "characters": 9546,
+      "lines": 335,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "marriage-interpretation-ii-2025",
+      "title": "最高人民法院关于适用《民法典》婚姻家庭编的解释（二）",
+      "documentType": "司法解释",
+      "topics": [
+        "marriage"
+      ],
+      "localPath": "knowledge-base/documents/marriage-interpretation-ii-2025.md",
+      "upstreamPath": "司法解释/最高人民法院关于适用《民法典》婚姻家庭编的解释（二）(2025-01-15).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于适用《民法典》婚姻家庭编的解释（二）(2025-01-15).md",
+      "sha256": "90d4d35cf1e6c05c7edd5462f7c8b1ac448d12547e1e7f0d0851c56b3661c9e4",
+      "bytes": 12902,
+      "characters": 4416,
+      "lines": 93,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "contract-interpretation-2023",
+      "title": "最高人民法院关于适用《民法典》合同编通则若干问题的解释",
+      "documentType": "司法解释",
+      "topics": [
+        "contract",
+        "consumer",
+        "lease"
+      ],
+      "localPath": "knowledge-base/documents/contract-interpretation-2023.md",
+      "upstreamPath": "司法解释/最高人民法院关于适用《民法典》合同编通则若干问题的解释(2023-12-04).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于适用《民法典》合同编通则若干问题的解释(2023-12-04).md",
+      "sha256": "90cc7f52226c2a2e79bfc151352e686a517a71306280d8f202c26f4ad32d756a",
+      "bytes": 49573,
+      "characters": 16889,
+      "lines": 389,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "inheritance-interpretation-i-2020",
+      "title": "最高人民法院关于适用《民法典》继承编的解释（一）",
+      "documentType": "司法解释",
+      "topics": [
+        "inheritance"
+      ],
+      "localPath": "knowledge-base/documents/inheritance-interpretation-i-2020.md",
+      "upstreamPath": "司法解释/最高人民法院关于适用《民法典》继承编的解释（一）(2020-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于适用《民法典》继承编的解释（一）(2020-12-29).md",
+      "sha256": "679998443ac5c5520d597228fa6143f0c91fde689888dfea1968df9eacd4de7e",
+      "bytes": 10177,
+      "characters": 3551,
+      "lines": 125,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "private-lending-interpretation-2020",
+      "title": "最高人民法院关于审理民间借贷案件适用法律若干问题的规定（2020年修正）",
+      "documentType": "司法解释",
+      "topics": [
+        "loan"
+      ],
+      "localPath": "knowledge-base/documents/private-lending-interpretation-2020.md",
+      "upstreamPath": "司法解释/最高人民法院关于审理民间借贷案件适用法律若干问题的规定(2020-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于审理民间借贷案件适用法律若干问题的规定(2020-12-29).md",
+      "sha256": "807624be9a7d522e2c3323b092a58cd7498caafd9d9ca8dc650765c3b47464f6",
+      "bytes": 14590,
+      "characters": 5056,
+      "lines": 159,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "consumer-protection-law-2013",
+      "title": "中华人民共和国消费者权益保护法（2013年修正）",
+      "documentType": "法律",
+      "topics": [
+        "consumer"
+      ],
+      "localPath": "knowledge-base/documents/consumer-protection-law-2013.md",
+      "upstreamPath": "民法商法/消费者权益保护法(2013-10-25).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/民法商法/消费者权益保护法(2013-10-25).md",
+      "sha256": "614b5e84ec7b7e73582e418d7d3cebd02f6e1d794a614e803a9b94fe6503caa4",
+      "bytes": 23806,
+      "characters": 8234,
+      "lines": 303,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "consumer-protection-regulation-2024",
+      "title": "中华人民共和国消费者权益保护法实施条例",
+      "documentType": "行政法规",
+      "topics": [
+        "consumer"
+      ],
+      "localPath": "knowledge-base/documents/consumer-protection-regulation-2024.md",
+      "upstreamPath": "行政法规/消费者权益保护法实施条例(2024-03-15).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法规/消费者权益保护法实施条例(2024-03-15).md",
+      "sha256": "24a03bb805c5e7f726aa1931d5235d2837e1798bae5a1a8cbef91ebba8d7e5ab",
+      "bytes": 20204,
+      "characters": 6936,
+      "lines": 181,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "food-safety-law-2025",
+      "title": "中华人民共和国食品安全法（2025年修正）",
+      "documentType": "法律",
+      "topics": [
+        "consumer"
+      ],
+      "localPath": "knowledge-base/documents/food-safety-law-2025.md",
+      "upstreamPath": "行政法/食品安全法(2025-09-12).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法/食品安全法(2025-09-12).md",
+      "sha256": "ee04a3b3fbfe02191fa4518220801b44ca36991e083085005d509d5f32e50ceb",
+      "bytes": 90972,
+      "characters": 31118,
+      "lines": 911,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "food-safety-interpretation-i-2020",
+      "title": "最高人民法院关于审理食品安全民事纠纷案件适用法律若干问题的解释（一）",
+      "documentType": "司法解释",
+      "topics": [
+        "consumer"
+      ],
+      "localPath": "knowledge-base/documents/food-safety-interpretation-i-2020.md",
+      "upstreamPath": "司法解释/最高人民法院关于审理食品安全民事纠纷案件适用法律若干问题的解释（一）(2020-12-08).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于审理食品安全民事纠纷案件适用法律若干问题的解释（一）(2020-12-08).md",
+      "sha256": "3ebe2ad691dd0637fd4181cd987e188e45b8498e3f531075748ff4fad48cad6d",
+      "bytes": 6256,
+      "characters": 2170,
+      "lines": 61,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "anti-domestic-violence-law-2015",
+      "title": "中华人民共和国反家庭暴力法",
+      "documentType": "法律",
+      "topics": [
+        "marriage",
+        "privacy"
+      ],
+      "localPath": "knowledge-base/documents/anti-domestic-violence-law-2015.md",
+      "upstreamPath": "社会法/反家庭暴力法(2015-12-27).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/社会法/反家庭暴力法(2015-12-27).md",
+      "sha256": "cbac45bdd9e129be42708ded0421efad3f10c8cd236079cbdbbfb34717ba3939",
+      "bytes": 9562,
+      "characters": 3346,
+      "lines": 143,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "minors-protection-law-2024",
+      "title": "中华人民共和国未成年人保护法（2024年修正）",
+      "documentType": "法律",
+      "topics": [
+        "privacy",
+        "marriage"
+      ],
+      "localPath": "knowledge-base/documents/minors-protection-law-2024.md",
+      "upstreamPath": "社会法/未成年人保护法(2024-04-26).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/社会法/未成年人保护法(2024-04-26).md",
+      "sha256": "7ba92e9c5e99895537cee94ce54ef657c94c200279f2084fcd33792c6265d154",
+      "bytes": 50565,
+      "characters": 17367,
+      "lines": 533,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "personal-information-protection-law-2021",
+      "title": "中华人民共和国个人信息保护法",
+      "documentType": "法律",
+      "topics": [
+        "privacy"
+      ],
+      "localPath": "knowledge-base/documents/personal-information-protection-law-2021.md",
+      "upstreamPath": "行政法/个人信息保护法(2021-08-20).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法/个人信息保护法(2021-08-20).md",
+      "sha256": "b18630c690cd53cf5b73143a3dd4066ca7107dc6c7c2b7997cd566a0dc118cfd",
+      "bytes": 27331,
+      "characters": 9459,
+      "lines": 369,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "road-traffic-safety-law-2021",
+      "title": "中华人民共和国道路交通安全法（2021年修正）",
+      "documentType": "法律",
+      "topics": [
+        "traffic"
+      ],
+      "localPath": "knowledge-base/documents/road-traffic-safety-law-2021.md",
+      "upstreamPath": "行政法/道路交通安全法(2021-04-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法/道路交通安全法(2021-04-29).md",
+      "sha256": "464ca2127ed7021f3132aeb60f2ee5c06c2ed4bb09379e8bc6bc6e8c41510119",
+      "bytes": 47590,
+      "characters": 16426,
+      "lines": 595,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "road-traffic-regulation-2017",
+      "title": "中华人民共和国道路交通安全法实施条例（2017年修订）",
+      "documentType": "行政法规",
+      "topics": [
+        "traffic"
+      ],
+      "localPath": "knowledge-base/documents/road-traffic-regulation-2017.md",
+      "upstreamPath": "行政法规/道路交通安全法实施条例(2017-10-07).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法规/道路交通安全法实施条例(2017-10-07).md",
+      "sha256": "6d0bde9c93c21eac1daac8b360ccf64feb51a38e6c96b821686e1f0356cd1d30",
+      "bytes": 45263,
+      "characters": 15849,
+      "lines": 639,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "traffic-damages-interpretation-2020",
+      "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释（2020年修正）",
+      "documentType": "司法解释",
+      "topics": [
+        "traffic"
+      ],
+      "localPath": "knowledge-base/documents/traffic-damages-interpretation-2020.md",
+      "upstreamPath": "司法解释/最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释(2020-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释(2020-12-29).md",
+      "sha256": "da81a9d4c9e7bfdecfc07bd031ebc07d99c049d79952c9f57704435eb634a037",
+      "bytes": 10706,
+      "characters": 3710,
+      "lines": 119,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "traffic-damages-interpretation-ii-2026",
+      "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释（二）",
+      "documentType": "司法解释",
+      "topics": [
+        "traffic"
+      ],
+      "localPath": "knowledge-base/documents/traffic-damages-interpretation-ii-2026.md",
+      "upstreamPath": "司法解释/最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释（二）(2026-05-06).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/司法解释/最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释（二）(2026-05-06).md",
+      "sha256": "160fb4268e00a758af054b8c86b9f1e07cd6649b8e739ac978677622b1990915",
+      "bytes": 6610,
+      "characters": 2284,
+      "lines": 51,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "civil-procedure-law-2023",
+      "title": "中华人民共和国民事诉讼法（2023年修正）",
+      "documentType": "法律",
+      "topics": [
+        "contract",
+        "labor",
+        "traffic"
+      ],
+      "localPath": "knowledge-base/documents/civil-procedure-law-2023.md",
+      "upstreamPath": "诉讼与非诉讼程序法/民事诉讼法(2023-09-01).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/诉讼与非诉讼程序法/民事诉讼法(2023-09-01).md",
+      "sha256": "00c000d9618b61713ef8b8518971bfe60d55c1d5b82ac5e0e0ac1aeb9d7ea9c2",
+      "bytes": 102465,
+      "characters": 35551,
+      "lines": 1451,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "public-security-law-2025",
+      "title": "中华人民共和国治安管理处罚法（2025年修订）",
+      "documentType": "法律",
+      "topics": [
+        "privacy",
+        "marriage"
+      ],
+      "localPath": "knowledge-base/documents/public-security-law-2025.md",
+      "upstreamPath": "行政法/治安管理处罚法(2025-06-27).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/行政法/治安管理处罚法(2025-06-27).md",
+      "sha256": "0a5ddf4286336b46d9724bbb3078b108f22c79870309cdb23d9f7566c82f7e67",
+      "bytes": 63528,
+      "characters": 21894,
+      "lines": 825,
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "id": "criminal-law-2023",
+      "title": "中华人民共和国刑法（2023年修正）",
+      "documentType": "法律",
+      "topics": [
+        "privacy"
+      ],
+      "localPath": "knowledge-base/documents/criminal-law-2023.md",
+      "upstreamPath": "刑法/刑法(2023-12-29).md",
+      "upstreamUrl": "https://github.com/LawRefBook/Laws/blob/8d57497a5ccc2961de01be76bde61f8a34dd3589/刑法/刑法(2023-12-29).md",
+      "sha256": "1c31c176a8378e6658443ddb81938b5ab64157820db40946f8913778ab6195a1",
+      "bytes": 218810,
+      "characters": 75290,
+      "lines": 2523,
+      "retrievedAt": "2026-12-29"
+    }
+  ]
+}

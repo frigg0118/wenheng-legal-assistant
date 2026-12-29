@@ -1,11 +1,15 @@
-const CACHE_NAME = "wenheng-legal-v1";
+const CACHE_NAME = "wenheng-legal-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
+  "./documents.js",
   "./knowledge.js",
+  "./engine.js",
   "./app.js",
   "./manifest.webmanifest",
+  "./knowledge-base/manifest.json",
+  "./config/agent-config.json",
   "./assets/icon.svg",
   "./assets/icon-192.png",
   "./assets/icon-512.png",
